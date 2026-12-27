@@ -8,10 +8,8 @@
 2. **第三方数据集与论文配图**：ImageNet、CIFAR 等数据集以及论文原文插图，其版权归原权利人所有，**不包含在本仓库中**。请通过各数据集与论文的官方渠道获取，并遵守其各自的许可条款。
 3. **收集图片**：作者在学习过程中收集、但无法确认完整授权链条的图片，仅保存在本地 `data/` 目录用于调试，**不通过本仓库或 Release 公开分发**。
 4. **用途限制**：`assets/original/` 中的图片仅用于本项目代码的测试、演示与模型调试，不构成对任何特定训练精度或生产效果的承诺；使用者应自行准备合规的正式训练数据集。
-5. **权利通知**：如认为仓库内任何内容侵犯您的合法权益，请通过仓库 Issue 或 `[作者联系邮箱]` 联系，作者将在核实后及时处理。
-6. **独立创作说明**：入库原创图片的创作方式与日期记录于 `ASSETS_REGISTRY.md`。除上述明确授权外，本政策不授予任何商标、专利或数据集本身的使用权。
-
-> 说明：任何免责声明都不能替代素材的合法来源。对于来源不明或可能涉及第三方权利的素材，正确做法是不公开分发，而不是以“如有雷同纯属巧合”等表述作为抗辩。
+5. **权利通知、许可范围与反敲诈声明**：详见独立文件 [AI训练图片库免责声明.md](./AI训练图片库免责声明.md)（含权属核实、Apache-2.0 许可边界、超范围使用责任及报案路径）。
+6. **独立创作说明**：入库原创图片的创作方式与入库时间记录于 `ASSETS_REGISTRY.md`。非原创或授权链条不完整的图片不进入公开仓库，仅在本地环境用于调试。除上述明确授权外，本政策不授予任何商标、专利或数据集本身的使用权。
 
 ## English
 
@@ -21,7 +19,5 @@ The assets in this repository (`qrain_jinlin_AI`) are handled according to their
 2. **Third-party datasets and paper figures**: Datasets such as ImageNet/CIFAR and figures from the original papers remain the property of their respective right holders and are **not included in this repository**. Obtain them from the official channels and comply with their licenses.
 3. **Collected images**: Images gathered during study for which the full licensing chain cannot be confirmed are kept only in the local `data/` directory for debugging and are **not publicly distributed through this repository or its Releases**.
 4. **Permitted use**: Images in `assets/original/` are intended solely for testing, demonstration, and debugging of this project's code. They do not guarantee any particular training accuracy or production result. Users must supply their own legally compliant datasets for formal training.
-5. **Rights notices**: If you believe any content in this repository infringes your rights, please contact the author via a repository Issue or `[author contact email]`. Valid notices will be reviewed and handled promptly.
-6. **Independent creation record**: The creation method and date of each included original image are recorded in `ASSETS_REGISTRY.md`. Except for the explicit grants above, this policy grants no trademark, patent, or dataset usage rights.
-
-> A disclaimer cannot replace lawful provenance. Assets with unclear origin or possible third-party rights should not be publicly distributed; “any similarity is coincidental” is not a substitute for proper authorization.
+5. **Rights notices, license scope, and anti-extortion statement**: See the standalone [AI训练图片库免责声明.md](./AI训练图片库免责声明.md), which covers ownership verification, the Apache-2.0 license boundary, liability for use beyond the license, and the reporting path for extortion.
+6. **Independent creation record**: The creation method and intake date of each included original image are recorded in `ASSETS_REGISTRY.md`. Non-original images or images with an incomplete licensing chain are not included in the public repository and are used only for local debugging. Except for the explicit grants above, this policy grants no trademark, patent, or dataset usage rights.
