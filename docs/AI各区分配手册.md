@@ -72,7 +72,8 @@ python tools/compress_assets.py assets/original --apply --min-kb 20
 
 ### 2.4 配套文件
 
-- `ASSETS_POLICY.md`（中英双语）：对外说明仓库随附什么、不随附什么、第三方数据如何获取、侵权通知方式。
+- `ASSETS_POLICY.md`（中英双语）：对外说明仓库随附什么、不随附什么、第三方数据如何获取。
+- `DISCLAIMER.md`（中英双语）：权属核实、Apache 许可边界、超范围使用责任与反敲诈报案声明；由 `ASSETS_POLICY.md` 链接引用。
 - `ASSETS_REGISTRY.md`：原创素材来源与日期登记表。
 - `assets/original/README.md`：一句话说明本目录仅为作者原创调试素材及授权。
 
