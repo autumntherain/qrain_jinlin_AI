@@ -1,42 +1,48 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-env/
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-*.egg-info/
-.installed.cfg
-*.egg
-
-# 本项目重点拦截
+# ===== 数据集 / 权重 / 收集素材：绝不进 git =====
+# data/ 下的第三方数据集、网络收集图(data/raw/)仅本地调试，不公开分发
 data/
-weights/
+datasets/
 *.pth
 *.pt
-*.safetensors
 *.onnx
+*.safetensors
+*.ckpt
+*.h5
+*.npz
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# ===== 运行时产物 =====
 runs/
 logs/
+outputs/
 *.log
+*.csv.bak
+checkpoints/
 
-# IDE
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.Python
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ===== 压缩备份目录（本地临时） =====
+.asset_backup/
+
+# ===== 编辑器 =====
 .vscode/
 .idea/
 *.swp
-*.swo
-
-# OS
 .DS_Store
-Thumbs.db
+
+# 说明：
+# 1. 权重与数据集请放到 GitHub Release / 网盘，仓库里只保留下载脚本与校验值。
+# 2. 若某类文件确实必须提交（如 4MB 内的演示权重），用 .gitattributes 走 LFS，
+#    并在 check_repo_size.py 里用 --allow 显式豁免，避免体积悄悄失控。
+
